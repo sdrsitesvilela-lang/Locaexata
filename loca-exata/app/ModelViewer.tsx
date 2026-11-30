@@ -1,5 +1,6 @@
-import AiTurntable from './AiTurntable';
-export default function ModelViewer({slug,name}:{slug:string;cell:number|null;name:string}){
- const asset=slug==='betoneiras'?'betoneira':slug.startsWith('gerador-')?(Number(slug.match(/gerador-(\d+)/)?.[1])<=15?'geradores':'geradores-cabinados'):slug;
- return <div><AiTurntable key={asset} asset={asset} name={name}/>{slug.startsWith('gerador-')&&<p className="fine">Animação genérica da categoria, compartilhada entre potências. Não reproduz o modelo específico ou suas dimensões.</p>}</div>;
-}
+'use client';
+import {useRef,useState} from 'react';
+import dynamic from 'next/dynamic';
+import {assetFor} from './media';
+const Turntable=dynamic(()=>import('./AiTurntable'),{ssr:false,loading:()=> <p role="status">Carregando visualização…</p>});
+export default function ModelViewer({slug,name}:{slug:string;cell?:number|null;name:string}){const dialog=useRef<HTMLDialogElement>(null);const [active,setActive]=useState(false);const asset=assetFor(slug);function close(){dialog.current?.close();setActive(false)}return <div className="product-view"><div className="product-still"><img src={`/images/products/${asset}.webp`} alt={name} width="640" height="640"/><span className="image-note">Imagem ilustrativa</span></div><button className="button secondary view-trigger" onClick={()=>{setActive(true);dialog.current?.showModal()}}><span aria-hidden="true">↻</span> Explorar em 360°</button><dialog ref={dialog} onClose={()=>setActive(false)} onClick={e=>{if(e.target===e.currentTarget)close()}} className="viewer-dialog" aria-labelledby="viewer-title"><div className="dialog-top"><div><span className="eyebrow">VISUALIZAÇÃO DO EQUIPAMENTO</span><h2 id="viewer-title">{name}</h2></div><button onClick={close} className="close-dialog" aria-label="Fechar visualização">✕</button></div>{active&&<Turntable asset={asset} name={name}/>}<p className="viewer-disclosure">Vistas ilustrativas geradas por IA. A aparência pode variar conforme o modelo disponível.</p></dialog></div>}

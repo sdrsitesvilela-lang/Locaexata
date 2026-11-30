@@ -296,7 +296,9 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "3 kVA"
+      "Potência anunciada": "3 kVA",
+      "Tensões": "110 / 220 V, conforme configuração",
+      "Sistema": "Monofásico"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -312,7 +314,9 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "8 kVA"
+      "Potência anunciada": "8 kVA",
+      "Tensões": "110 / 220 V, conforme configuração",
+      "Sistema": "Monofásico"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -354,7 +358,9 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "12 kVA"
+      "Potência anunciada": "12 kVA",
+      "Tensões": "110 / 220 V, conforme configuração",
+      "Sistema": "Monofásico ou trifásico, conforme configuração"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -370,7 +376,9 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "15 kVA"
+      "Potência anunciada": "15 kVA",
+      "Tensões": "110 / 220 V, conforme configuração",
+      "Sistema": "Monofásico ou trifásico, conforme configuração"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -717,7 +725,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "300 kVA"
+      "Potência anunciada": "300 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -733,7 +744,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "350 kVA"
+      "Potência anunciada": "350 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -749,7 +763,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "380 kVA"
+      "Potência anunciada": "380 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -765,7 +782,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "400 kVA"
+      "Potência anunciada": "400 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -781,7 +801,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "440 kVA"
+      "Potência anunciada": "440 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -797,7 +820,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "450 kVA"
+      "Potência anunciada": "450 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -813,7 +839,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "500 kVA"
+      "Potência anunciada": "500 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -829,7 +858,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "550 kVA"
+      "Potência anunciada": "550 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -845,7 +877,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "600 kVA"
+      "Potência anunciada": "600 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -861,7 +896,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "650 kVA"
+      "Potência anunciada": "650 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -877,7 +915,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "700 kVA"
+      "Potência anunciada": "700 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -893,7 +934,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "750 kVA"
+      "Potência anunciada": "750 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -909,7 +953,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "800 kVA"
+      "Potência anunciada": "800 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -925,7 +972,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "850 kVA"
+      "Potência anunciada": "850 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -941,7 +991,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "900 kVA"
+      "Potência anunciada": "900 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -957,7 +1010,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "950 kVA"
+      "Potência anunciada": "950 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
@@ -973,7 +1029,10 @@
     "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
     "features": [],
     "specs": {
-      "Potência anunciada": "1000 kVA"
+      "Potência anunciada": "1000 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
     },
     "dimensions": null,
     "source": "https://www.locaexata.com.br/geradores",
