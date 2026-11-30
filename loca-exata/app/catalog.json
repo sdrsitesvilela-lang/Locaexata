@@ -1,0 +1,983 @@
+[
+  {
+    "slug": "betoneiras",
+    "name": "Betoneiras",
+    "category": "Concreto",
+    "cell": 0,
+    "image": "",
+    "description": "Mistura de concreto para obras e reformas.",
+    "features": [
+      "150 e 400 litros",
+      "Elétrico ou a gasolina"
+    ],
+    "specs": {
+      "Capacidades anunciadas": "150 e 400 litros",
+      "Acionamento": "Elétrico ou a gasolina"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "compactadores",
+    "name": "Compactador de percussão",
+    "category": "Solo",
+    "cell": 1,
+    "image": "",
+    "description": "Compactação de valas e áreas de reaterro.",
+    "features": [],
+    "specs": {},
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "geradores",
+    "name": "Geradores compactos",
+    "category": "Energia",
+    "cell": 2,
+    "image": "",
+    "description": "Alimentação elétrica de pequenas obras e eventos.",
+    "features": [
+      "3, 8, 12 e 15 kVA",
+      "110 / 220 V; confirmar versão"
+    ],
+    "specs": {
+      "Potências anunciadas": "3, 8, 12 e 15 kVA",
+      "Tensões anunciadas": "110 / 220 V; confirmar versão"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "andaimes",
+    "name": "Andaimes metálicos",
+    "category": "Acesso",
+    "cell": 3,
+    "image": "",
+    "description": "Estruturas de acesso para os trabalhos da obra.",
+    "features": [
+      "Torres, pisos, escoras e acessórios"
+    ],
+    "specs": {
+      "Linha anunciada": "Torres, pisos, escoras e acessórios"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "escadas",
+    "name": "Escada de fibra",
+    "category": "Acesso",
+    "cell": 4,
+    "image": "",
+    "description": "Escadas tipo Cemig para acesso em altura.",
+    "features": [
+      "6 a 10,20 m"
+    ],
+    "specs": {
+      "Extensões anunciadas": "6 a 10,20 m"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "motobombas",
+    "name": "Motobomba",
+    "category": "Bombeamento",
+    "cell": 5,
+    "image": "",
+    "description": "Transferência de água e drenagem para obras e lavouras.",
+    "features": [],
+    "specs": {},
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "lavadoras",
+    "name": "Lavadora de alta pressão",
+    "category": "Limpeza",
+    "cell": 6,
+    "image": "",
+    "description": "Limpeza de pisos, fachadas e máquinas.",
+    "features": [],
+    "specs": {},
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "hidrojet",
+    "name": "Lavadora hidrojet",
+    "category": "Limpeza",
+    "cell": 7,
+    "image": "",
+    "description": "Limpeza industrial pesada.",
+    "features": [],
+    "specs": {},
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "placas-vibratorias",
+    "name": "Placa vibratória",
+    "category": "Solo",
+    "cell": 8,
+    "image": "",
+    "description": "Compactação de solo e asfalto.",
+    "features": [],
+    "specs": {},
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "marteletes",
+    "name": "Marteletes e rompedores",
+    "category": "Ferramentas",
+    "cell": 9,
+    "image": "",
+    "description": "Ferramentas para trabalhos de demolição.",
+    "features": [
+      "5 a 30 kg"
+    ],
+    "specs": {
+      "Faixa anunciada": "5 a 30 kg"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "furadeiras",
+    "name": "Furadeira industrial",
+    "category": "Ferramentas",
+    "cell": 10,
+    "image": "",
+    "description": "Perfuração para aplicações industriais.",
+    "features": [
+      "3/8 a 5/8",
+      "Modelos com base magnética"
+    ],
+    "specs": {
+      "Mandris anunciados": "3/8 a 5/8",
+      "Linha anunciada": "Modelos com base magnética"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "compressores",
+    "name": "Compressor de ar",
+    "category": "Ferramentas",
+    "cell": 11,
+    "image": "",
+    "description": "Fornecimento de ar comprimido com mangueira.",
+    "features": [
+      "24 a 140 libras — confirmar unidade e modelo"
+    ],
+    "specs": {
+      "Faixa anunciada na fonte": "24 a 140 libras — confirmar unidade e modelo"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "esmerilhadeiras",
+    "name": "Esmerilhadeira",
+    "category": "Ferramentas",
+    "cell": 12,
+    "image": "",
+    "description": "Corte e desbaste conforme disco e aplicação.",
+    "features": [
+      "4 e 7 polegadas"
+    ],
+    "specs": {
+      "Discos anunciados": "4 e 7 polegadas"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "solda",
+    "name": "Máquina de solda",
+    "category": "Ferramentas",
+    "cell": 13,
+    "image": "",
+    "description": "Equipamentos para trabalhos de soldagem.",
+    "features": [
+      "160 a 250 A",
+      "Inversora ou convencional"
+    ],
+    "specs": {
+      "Correntes anunciadas": "160 a 250 A",
+      "Tipos anunciados": "Inversora ou convencional"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "enceradeiras",
+    "name": "Enceradeira industrial",
+    "category": "Limpeza",
+    "cell": 14,
+    "image": "",
+    "description": "Limpeza e polimento de pisos.",
+    "features": [],
+    "specs": {},
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "geradores-cabinados",
+    "name": "Geradores cabinados",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para operações de grande porte.",
+    "features": [
+      "300 a 1000 kVA",
+      "380 / 440 V trifásico"
+    ],
+    "specs": {
+      "Faixa anunciada": "300 a 1000 kVA",
+      "Tensões anunciadas": "380 / 440 V trifásico"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "transformadores",
+    "name": "Transformador",
+    "category": "Energia",
+    "cell": null,
+    "image": "",
+    "description": "Adequação da tensão para equipamentos específicos.",
+    "features": [],
+    "specs": {},
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-3kva",
+    "name": "Gerador 3 kVA",
+    "category": "Energia",
+    "cell": 2,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "3 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-8kva",
+    "name": "Gerador 8 kVA",
+    "category": "Energia",
+    "cell": 2,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "8 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-10kva",
+    "name": "Gerador 10 kVA",
+    "category": "Energia",
+    "cell": 2,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "10 kVA",
+      "Potência ativa": "≈ 8 kW",
+      "Frequência": "60 Hz",
+      "Tensão": "220 V, confirmar versão",
+      "Motor": "Diesel ou gasolina, conforme modelo",
+      "Peso": "≈ 180 kg",
+      "Tanque": "≈ 30–40 L",
+      "Consumo a plena carga": "≈ 4 L/h",
+      "Autonomia a plena carga": "≈ 8–10 h",
+      "Partida": "Elétrica 12 V",
+      "Ruído a 7 m": "78 dB(A)"
+    },
+    "dimensions": "≈ 1.100 × 750 × 800 mm",
+    "source": "https://locaexata.com.br/gerador-10kva.html",
+    "sourceNote": "A própria ficha apresenta valores aproximados e versões diferentes. Não constitui ficha de um modelo confirmado. Ordem das dimensões não identificada.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-12kva",
+    "name": "Gerador 12 kVA",
+    "category": "Energia",
+    "cell": 2,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "12 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-15kva",
+    "name": "Gerador 15 kVA",
+    "category": "Energia",
+    "cell": 2,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "15 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-18kva",
+    "name": "Gerador 18 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "18 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-20kva",
+    "name": "Gerador 20 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "20 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-25kva",
+    "name": "Gerador 25 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "25 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-30kva",
+    "name": "Gerador 30 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "30 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-33kva",
+    "name": "Gerador 33 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "33 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-40kva",
+    "name": "Gerador 40 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "40 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-50kva",
+    "name": "Gerador 50 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "50 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-55kva",
+    "name": "Gerador 55 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "55 kVA",
+      "Marca informada": "Stemac",
+      "Potência ativa": "44 kW",
+      "Frequência": "50/60 Hz",
+      "Tensão de saída": "220 a 440 V",
+      "Fator de potência": "0,8",
+      "Motor": "Diesel 4T",
+      "Partida": "Elétrica 12 V",
+      "Consumo publicado": "11,6 L/h (regime não informado)",
+      "Tanque": "200 L",
+      "Ruído a 7 m": "65–75 dB(A)",
+      "Peso": "1.115 kg"
+    },
+    "dimensions": "2.195 × 850 × 1.396 mm",
+    "source": "https://locaexata.com.br/gerador%2055kva.html",
+    "sourceNote": "Valores publicados na ficha da Loca Exata para o gerador Stemac 55 kVA. Confirme a versão fornecida. A ordem das dimensões não está identificada na fonte.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-60kva",
+    "name": "Gerador 60 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "60 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-75kva",
+    "name": "Gerador 75 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "75 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-80kva",
+    "name": "Gerador 80 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "80 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-100kva",
+    "name": "Gerador 100 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "100 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-115kva",
+    "name": "Gerador 115 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "115 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-125kva",
+    "name": "Gerador 125 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "125 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-150kva",
+    "name": "Gerador 150 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "150 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-175kva",
+    "name": "Gerador 175 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "175 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-200kva",
+    "name": "Gerador 200 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "200 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-225kva",
+    "name": "Gerador 225 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "225 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-250kva",
+    "name": "Gerador 250 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "250 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-260kva",
+    "name": "Gerador 260 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "260 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-300kva",
+    "name": "Gerador 300 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "300 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-350kva",
+    "name": "Gerador 350 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "350 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-380kva",
+    "name": "Gerador 380 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "380 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-400kva",
+    "name": "Gerador 400 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "400 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-440kva",
+    "name": "Gerador 440 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "440 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-450kva",
+    "name": "Gerador 450 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "450 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-500kva",
+    "name": "Gerador 500 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "500 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-550kva",
+    "name": "Gerador 550 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "550 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-600kva",
+    "name": "Gerador 600 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "600 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-650kva",
+    "name": "Gerador 650 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "650 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-700kva",
+    "name": "Gerador 700 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "700 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-750kva",
+    "name": "Gerador 750 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "750 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-800kva",
+    "name": "Gerador 800 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "800 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-850kva",
+    "name": "Gerador 850 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "850 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-900kva",
+    "name": "Gerador 900 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "900 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-950kva",
+    "name": "Gerador 950 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "950 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  },
+  {
+    "slug": "gerador-1000kva",
+    "name": "Gerador 1000 kVA",
+    "category": "Energia",
+    "cell": 15,
+    "image": "",
+    "description": "Geração de energia para sua aplicação. O dimensionamento final depende da carga, tensão e regime de operação.",
+    "features": [],
+    "specs": {
+      "Potência anunciada": "1000 kVA"
+    },
+    "dimensions": null,
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "illustrative": true
+  }
+]
