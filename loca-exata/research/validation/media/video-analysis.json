@@ -1,0 +1,100 @@
+[
+  {
+    "name": "geradores-estrutura",
+    "original": {
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_name": "aac",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "48.528299",
+          "size": "7207507"
+        }
+      },
+      "audioChecksum": "MD5=a6c0c629036dfcfae4eb27bc464a4056"
+    },
+    "treated": {
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_name": "aac",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "48.528005",
+          "size": "10193530"
+        }
+      },
+      "audioChecksum": "MD5=a6c0c629036dfcfae4eb27bc464a4056"
+    }
+  },
+  {
+    "name": "climatizadores",
+    "original": {
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_name": "aac",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "18.783537",
+          "size": "2239205"
+        }
+      },
+      "audioChecksum": "MD5=77d7974531feebec1a4548f0e7fcabbd"
+    },
+    "treated": {
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_name": "aac",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "18.783991",
+          "size": "3061096"
+        }
+      },
+      "audioChecksum": "MD5=77d7974531feebec1a4548f0e7fcabbd"
+    }
+  }
+]

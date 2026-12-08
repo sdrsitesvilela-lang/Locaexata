@@ -1,0 +1,207 @@
+[
+  {
+    "name": "andaimes",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "betoneira",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "compactadores",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "compressores",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "enceradeiras",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "escadas",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "esmerilhadeiras",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "furadeiras",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "geradores-cabinados",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "geradores",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "hidrojet",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "lavadoras",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "marteletes",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "placas-vibratorias",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "solda",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "transformadores",
+    "folder": "products",
+    "white": true
+  },
+  {
+    "name": "andaimes",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "aspirador",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "betoneiras",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "compactadores",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "escoras",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "furadeira",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "gerador-20kva",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "gerador-55kva",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "lavadora-industrial",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "lavadora",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "marteletes",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "pisos-metalicos",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "rocadeira",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "rosqueadeira",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "serra-clipper",
+    "folder": "reais",
+    "white": true
+  },
+  {
+    "name": "fachada-gerador",
+    "folder": "reais",
+    "white": false
+  },
+  {
+    "name": "fachada-placa",
+    "folder": "reais",
+    "white": false
+  },
+  {
+    "name": "fachada",
+    "folder": "reais",
+    "white": false
+  },
+  {
+    "name": "galpao-geradores",
+    "folder": "reais",
+    "white": false
+  },
+  {
+    "name": "gerador-amarelo",
+    "folder": "reais",
+    "white": false
+  },
+  {
+    "name": "geradores-stemac",
+    "folder": "reais",
+    "white": false
+  },
+  {
+    "name": "geradores-verdes",
+    "folder": "reais",
+    "white": false
+  },
+  {
+    "name": "operacao-caminhao",
+    "folder": "reais",
+    "white": false
+  },
+  {
+    "name": "transporte-geradores",
+    "folder": "reais",
+    "white": false
+  },
+  {
+    "name": "motobombas",
+    "folder": "products",
+    "white": true
+  }
+]

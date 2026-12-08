@@ -1,7 +1,8 @@
+import {imageAsset,catalogAsset} from './imageAssets';
 export function assetFor(slug:string){return slug==='betoneiras'?'betoneira':slug.startsWith('gerador-')?(Number(slug.match(/gerador-(\d+)/)?.[1])<=15?'geradores':'geradores-cabinados'):slug}
-export type EquipmentPhoto = {src:string; note:string; contain?:boolean};
-const real=(file:string,note='Foto da linha de equipamentos da Loca Exata'):EquipmentPhoto=>({src:'/images/reais/'+file+'.webp',note});
-const illustration=(file:string):EquipmentPhoto=>({src:'/images/products/'+file+'.webp',note:'Imagem ilustrativa — modelo sujeito a confirmação',contain:true});
+export type EquipmentPhoto = {src:string; originalSrc?:string; note:string; contain?:boolean};
+const real=(file:string,note='Foto da linha de equipamentos da Loca Exata'):EquipmentPhoto=>{const originalSrc='/images/reais/'+file+'.webp';const src=catalogAsset(originalSrc);return {src,originalSrc,note:note+(src!==originalSrc?' · tratamento digital':'')}};
+const illustration=(file:string):EquipmentPhoto=>({src:imageAsset('/images/products/'+file+'.webp'),note:'Imagem ilustrativa — modelo sujeito a confirmação',contain:true});
 export function photoFor(slug:string):EquipmentPhoto|null {
  const exact:Record<string,EquipmentPhoto>={
   'gerador-20kva':real('gerador-20kva','Foto publicada pela Loca Exata: gerador 20 kVA'),
