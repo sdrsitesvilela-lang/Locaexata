@@ -1,0 +1,6 @@
+
+> loca-exata@1.0.0 test:browser
+> node scripts/check-browser.cjs
+
+AXE home []
+PASS: filters, typo, sorting, pagination, generator, modal, form, consent, one conversion, responsive, images, accessibility, console

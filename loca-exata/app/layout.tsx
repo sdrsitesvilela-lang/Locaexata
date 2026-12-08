@@ -1,5 +1,5 @@
 import type {Metadata} from 'next';
-import {Header,Footer} from './SiteChrome';
+import {Header,Footer,QuickContact} from './SiteChrome';
 import './style.css';
 import Consent from './Consent';
 import {siteUrl} from './seo';
@@ -80,4 +80,4 @@ document.addEventListener('click', function(event) {
   }
   event.preventDefault();
   window.gtag_report_conversion(anchor.href);
-});`}}/></head><body><a className="skip" href="#conteudo">Pular para o conteúdo</a><Header/>{children}<Footer/><Consent/></body></html>}
+});`}}/></head><body><a className="skip" href="#conteudo">Pular para o conteúdo</a><Header/>{children}<Footer/><QuickContact/><Consent/></body></html>}
