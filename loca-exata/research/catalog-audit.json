@@ -1,0 +1,1740 @@
+[
+  {
+    "slug": "betoneiras",
+    "name": "Betoneiras",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/reais/betoneiras.webp",
+      "note": "Foto da linha de equipamentos da Loca Exata"
+    },
+    "specifications": {
+      "Capacidades anunciadas": "150 e 400 litros",
+      "Acionamento": "Elétrico ou a gasolina"
+    }
+  },
+  {
+    "slug": "compactadores",
+    "name": "Compactador de percussão",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/reais/compactadores.webp",
+      "note": "Foto da linha de equipamentos da Loca Exata"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "geradores",
+    "name": "Geradores compactos",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Potências anunciadas": "3, 8, 12 e 15 kVA",
+      "Tensões anunciadas": "110 / 220 V; confirmar versão"
+    }
+  },
+  {
+    "slug": "andaimes",
+    "name": "Andaimes metálicos",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/reais/andaimes.webp",
+      "note": "Foto da linha de equipamentos da Loca Exata"
+    },
+    "specifications": {
+      "Linha anunciada": "Torres, pisos, escoras e acessórios"
+    }
+  },
+  {
+    "slug": "escadas",
+    "name": "Escada de fibra",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/products/escadas.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Extensões anunciadas": "6 a 10,20 m"
+    }
+  },
+  {
+    "slug": "motobombas",
+    "name": "Motobomba",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/products/motobombas.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "lavadoras",
+    "name": "Lavadora de alta pressão",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/reais/lavadora.webp",
+      "note": "Foto da linha de equipamentos da Loca Exata"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "hidrojet",
+    "name": "Lavadora hidrojet",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/products/hidrojet.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "placas-vibratorias",
+    "name": "Placa vibratória",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/products/placas-vibratorias.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "marteletes",
+    "name": "Marteletes e rompedores",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/reais/marteletes.webp",
+      "note": "Foto da linha de equipamentos da Loca Exata"
+    },
+    "specifications": {
+      "Faixa anunciada": "5 a 30 kg"
+    }
+  },
+  {
+    "slug": "furadeiras",
+    "name": "Furadeira industrial",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/products/furadeiras.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Mandris anunciados": "3/8 a 5/8",
+      "Linha anunciada": "Modelos com base magnética"
+    }
+  },
+  {
+    "slug": "compressores",
+    "name": "Compressor de ar",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/products/compressores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Faixa anunciada na fonte": "24 a 140 libras — confirmar unidade e modelo"
+    }
+  },
+  {
+    "slug": "esmerilhadeiras",
+    "name": "Esmerilhadeira",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/products/esmerilhadeiras.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Discos anunciados": "4 e 7 polegadas"
+    }
+  },
+  {
+    "slug": "solda",
+    "name": "Máquina de solda",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/products/solda.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Correntes anunciadas": "160 a 250 A",
+      "Tipos anunciados": "Inversora ou convencional"
+    }
+  },
+  {
+    "slug": "enceradeiras",
+    "name": "Enceradeira industrial",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/products/enceradeiras.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "geradores-cabinados",
+    "name": "Geradores cabinados",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da linha de equipamentos da Loca Exata"
+    },
+    "specifications": {
+      "Faixa anunciada": "300 a 1000 kVA",
+      "Tensões anunciadas": "380 / 440 V trifásico"
+    }
+  },
+  {
+    "slug": "transformadores",
+    "name": "Transformador",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Linha anunciada no site com www, consultada via índice de busca em 27/11/2026. Modelo e disponibilidade sujeitos a confirmação.",
+    "photo": {
+      "src": "/images/products/transformadores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "gerador-3kva",
+    "name": "Gerador 3 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Potência anunciada": "3 kVA",
+      "Tensões": "110 / 220 V, conforme configuração",
+      "Sistema": "Monofásico"
+    }
+  },
+  {
+    "slug": "gerador-8kva",
+    "name": "Gerador 8 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Potência anunciada": "8 kVA",
+      "Tensões": "110 / 220 V, conforme configuração",
+      "Sistema": "Monofásico"
+    }
+  },
+  {
+    "slug": "gerador-10kva",
+    "name": "Gerador 10 kVA",
+    "source": "https://locaexata.com.br/gerador-10kva.html",
+    "sourceNote": "A própria ficha apresenta valores aproximados e versões diferentes. Não constitui ficha de um modelo confirmado. Ordem das dimensões não identificada.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Potência anunciada": "10 kVA",
+      "Potência ativa": "≈ 8 kW",
+      "Frequência": "60 Hz",
+      "Tensão": "220 V, confirmar versão",
+      "Motor": "Diesel ou gasolina, conforme modelo",
+      "Peso": "≈ 180 kg",
+      "Tanque": "≈ 30–40 L",
+      "Consumo a plena carga": "≈ 4 L/h",
+      "Autonomia a plena carga": "≈ 8–10 h",
+      "Partida": "Elétrica 12 V",
+      "Ruído a 7 m": "78 dB(A)"
+    }
+  },
+  {
+    "slug": "gerador-12kva",
+    "name": "Gerador 12 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Potência anunciada": "12 kVA",
+      "Tensões": "110 / 220 V, conforme configuração",
+      "Sistema": "Monofásico ou trifásico, conforme configuração"
+    }
+  },
+  {
+    "slug": "gerador-15kva",
+    "name": "Gerador 15 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Potência anunciada": "15 kVA",
+      "Tensões": "110 / 220 V, conforme configuração",
+      "Sistema": "Monofásico ou trifásico, conforme configuração"
+    }
+  },
+  {
+    "slug": "gerador-18kva",
+    "name": "Gerador 18 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "18 kVA"
+    }
+  },
+  {
+    "slug": "gerador-20kva",
+    "name": "Gerador 20 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/gerador-20kva.webp",
+      "note": "Foto publicada pela Loca Exata: gerador 20 kVA"
+    },
+    "specifications": {
+      "Potência anunciada": "20 kVA"
+    }
+  },
+  {
+    "slug": "gerador-25kva",
+    "name": "Gerador 25 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "25 kVA"
+    }
+  },
+  {
+    "slug": "gerador-30kva",
+    "name": "Gerador 30 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "30 kVA"
+    }
+  },
+  {
+    "slug": "gerador-33kva",
+    "name": "Gerador 33 kVA",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "33 kVA"
+    }
+  },
+  {
+    "slug": "gerador-40kva",
+    "name": "Gerador 40 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "40 kVA"
+    }
+  },
+  {
+    "slug": "gerador-50kva",
+    "name": "Gerador 50 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "50 kVA"
+    }
+  },
+  {
+    "slug": "gerador-55kva",
+    "name": "Gerador 55 kVA",
+    "source": "https://locaexata.com.br/gerador%2055kva.html",
+    "sourceNote": "Valores publicados na ficha da Loca Exata para o gerador Stemac 55 kVA. Confirme a versão fornecida. A ordem das dimensões não está identificada na fonte.",
+    "photo": {
+      "src": "/images/reais/gerador-55kva.webp",
+      "note": "Foto publicada pela Loca Exata: gerador 55 kVA"
+    },
+    "specifications": {
+      "Potência anunciada": "55 kVA",
+      "Marca informada": "Stemac",
+      "Potência ativa": "44 kW",
+      "Frequência": "50/60 Hz",
+      "Tensão de saída": "220 a 440 V",
+      "Fator de potência": "0,8",
+      "Motor": "Diesel 4T",
+      "Partida": "Elétrica 12 V",
+      "Consumo publicado": "11,6 L/h (regime não informado)",
+      "Tanque": "200 L",
+      "Ruído a 7 m": "65–75 dB(A)",
+      "Peso": "1.115 kg"
+    }
+  },
+  {
+    "slug": "gerador-60kva",
+    "name": "Gerador 60 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "60 kVA"
+    }
+  },
+  {
+    "slug": "gerador-75kva",
+    "name": "Gerador 75 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "75 kVA"
+    }
+  },
+  {
+    "slug": "gerador-80kva",
+    "name": "Gerador 80 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "80 kVA"
+    }
+  },
+  {
+    "slug": "gerador-100kva",
+    "name": "Gerador 100 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "100 kVA"
+    }
+  },
+  {
+    "slug": "gerador-115kva",
+    "name": "Gerador 115 kVA",
+    "source": "https://www.locaexata.com.br/",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "115 kVA"
+    }
+  },
+  {
+    "slug": "gerador-125kva",
+    "name": "Gerador 125 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "125 kVA"
+    }
+  },
+  {
+    "slug": "gerador-150kva",
+    "name": "Gerador 150 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "150 kVA"
+    }
+  },
+  {
+    "slug": "gerador-175kva",
+    "name": "Gerador 175 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "175 kVA"
+    }
+  },
+  {
+    "slug": "gerador-200kva",
+    "name": "Gerador 200 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "200 kVA"
+    }
+  },
+  {
+    "slug": "gerador-225kva",
+    "name": "Gerador 225 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "225 kVA"
+    }
+  },
+  {
+    "slug": "gerador-250kva",
+    "name": "Gerador 250 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "250 kVA"
+    }
+  },
+  {
+    "slug": "gerador-260kva",
+    "name": "Gerador 260 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "260 kVA"
+    }
+  },
+  {
+    "slug": "gerador-300kva",
+    "name": "Gerador 300 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "300 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-350kva",
+    "name": "Gerador 350 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "350 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-380kva",
+    "name": "Gerador 380 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "380 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-400kva",
+    "name": "Gerador 400 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "400 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-440kva",
+    "name": "Gerador 440 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "440 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-450kva",
+    "name": "Gerador 450 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "450 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-500kva",
+    "name": "Gerador 500 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "500 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-550kva",
+    "name": "Gerador 550 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "550 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-600kva",
+    "name": "Gerador 600 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "600 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-650kva",
+    "name": "Gerador 650 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "650 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-700kva",
+    "name": "Gerador 700 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "700 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-750kva",
+    "name": "Gerador 750 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "750 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-800kva",
+    "name": "Gerador 800 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "800 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-850kva",
+    "name": "Gerador 850 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "850 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-900kva",
+    "name": "Gerador 900 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "900 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-950kva",
+    "name": "Gerador 950 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "950 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-1000kva",
+    "name": "Gerador 1000 kVA",
+    "source": "https://www.locaexata.com.br/geradores",
+    "sourceNote": "Potência anunciada publicamente. Marca, versão, dimensões e disponibilidade devem ser confirmadas.",
+    "photo": {
+      "src": "/images/reais/geradores-stemac.webp",
+      "note": "Foto da frota; não identifica a potência selecionada"
+    },
+    "specifications": {
+      "Potência anunciada": "1000 kVA",
+      "Tensões": "380 / 440 V, sob demanda",
+      "Sistema": "Trifásico",
+      "Construção": "Cabinado"
+    }
+  },
+  {
+    "slug": "gerador-3-5kva",
+    "name": "Gerador 3,5 kVA",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Potência": "3,5 kVA"
+    }
+  },
+  {
+    "slug": "gerador-6-5kva",
+    "name": "Gerador 6,5 kVA",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Potência": "6,5 kVA"
+    }
+  },
+  {
+    "slug": "gerador-8kva-trifasico",
+    "name": "Gerador 8 kVA trifásico",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Sistema": "Trifásico"
+    }
+  },
+  {
+    "slug": "gerador-11kva-trifasico",
+    "name": "Gerador 11 kVA trifásico",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Sistema": "Trifásico"
+    }
+  },
+  {
+    "slug": "gerador-12kva-trifasico",
+    "name": "Gerador 12 kVA trifásico",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Sistema": "Trifásico"
+    }
+  },
+  {
+    "slug": "gerador-12-5kva",
+    "name": "Gerador 12,5 kVA",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/geradores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Potência": "12,5 kVA"
+    }
+  },
+  {
+    "slug": "betoneira-gasolina",
+    "name": "Betoneira a gasolina",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/betoneiras.webp",
+      "note": "Foto da linha de betoneiras; capacidade a confirmar"
+    },
+    "specifications": {
+      "Acionamento": "Gasolina"
+    }
+  },
+  {
+    "slug": "betoneira-150l",
+    "name": "Betoneira 150 litros",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/betoneiras.webp",
+      "note": "Foto da linha de betoneiras; capacidade a confirmar"
+    },
+    "specifications": {
+      "Capacidade": "150 litros"
+    }
+  },
+  {
+    "slug": "betoneira-400l",
+    "name": "Betoneira 400 litros",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/betoneiras.webp",
+      "note": "Foto da linha de betoneiras; capacidade a confirmar"
+    },
+    "specifications": {
+      "Capacidade": "400 litros"
+    }
+  },
+  {
+    "slug": "mangote-vibrador-38mm",
+    "name": "Mangote vibrador 38 mm",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {
+      "Diâmetro": "38 mm"
+    }
+  },
+  {
+    "slug": "mangote-vibrador-40mm",
+    "name": "Mangote vibrador 40 mm",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {
+      "Diâmetro": "40 mm"
+    }
+  },
+  {
+    "slug": "mangote-vibrador-45mm",
+    "name": "Mangote vibrador 45 mm",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {
+      "Diâmetro": "45 mm"
+    }
+  },
+  {
+    "slug": "mangote-vibrador-60mm",
+    "name": "Mangote vibrador 60 mm",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {
+      "Diâmetro": "60 mm"
+    }
+  },
+  {
+    "slug": "misturador-argamassa",
+    "name": "Misturador de argamassa manual",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "motor-acionamento-gasolina",
+    "name": "Motor de acionamento a gasolina",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {
+      "Acionamento": "Gasolina"
+    }
+  },
+  {
+    "slug": "motor-acionamento-eletrico",
+    "name": "Motor de acionamento elétrico",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {
+      "Acionamento": "Elétrico"
+    }
+  },
+  {
+    "slug": "vibrador-portatil",
+    "name": "Vibrador portátil",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "serra-clipper",
+    "name": "Serra Clipper",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/serra-clipper.webp",
+      "note": "Foto da linha de equipamentos da Loca Exata"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "compactador-solo-4t",
+    "name": "Compactador de solo 4T",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/compactadores.webp",
+      "note": "Foto da linha de compactadores"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "placa-reversivel-cr3",
+    "name": "Placa reversível CR3",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/placas-vibratorias.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "placa-reversivel-dpu-4045h",
+    "name": "Placa reversível DPU 4045H",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/placas-vibratorias.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "placa-vibratoria-asfalto",
+    "name": "Placa vibratória para asfalto",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/placas-vibratorias.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "perfurador-solo-gasolina",
+    "name": "Perfurador de solo a gasolina",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "trado-manual",
+    "name": "Trado manual",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "trado-gasolina",
+    "name": "Trado a gasolina",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "martelo-rompedor-5kg",
+    "name": "Martelo rompedor 5 kg",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/marteletes.webp",
+      "note": "Foto da linha de rompedores; peso a confirmar"
+    },
+    "specifications": {
+      "Peso anunciado": "5 kg"
+    }
+  },
+  {
+    "slug": "martelo-rompedor-10kg",
+    "name": "Martelo rompedor 10 kg",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/marteletes.webp",
+      "note": "Foto da linha de rompedores; peso a confirmar"
+    },
+    "specifications": {
+      "Peso anunciado": "10 kg"
+    }
+  },
+  {
+    "slug": "martelo-rompedor-16kg",
+    "name": "Martelo rompedor 16 kg",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/marteletes.webp",
+      "note": "Foto da linha de rompedores; peso a confirmar"
+    },
+    "specifications": {
+      "Peso anunciado": "16 kg"
+    }
+  },
+  {
+    "slug": "martelo-rompedor-30kg",
+    "name": "Martelo rompedor 30 kg",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/marteletes.webp",
+      "note": "Foto da linha de rompedores; peso a confirmar"
+    },
+    "specifications": {
+      "Peso anunciado": "30 kg"
+    }
+  },
+  {
+    "slug": "martelo-rotativo-5kg",
+    "name": "Martelo rotativo 5 kg",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {
+      "Peso anunciado": "5 kg"
+    }
+  },
+  {
+    "slug": "martelo-rotativo-10kg",
+    "name": "Martelo rotativo 10 kg",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {
+      "Peso anunciado": "10 kg"
+    }
+  },
+  {
+    "slug": "furadeira-encaixe-28",
+    "name": "Furadeira de encaixe 2.8 (3/4)",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/furadeira.webp",
+      "note": "Imagem de catálogo publicada pela Loca Exata",
+      "contain": true
+    },
+    "specifications": {
+      "Tensão anunciada": "220 V"
+    }
+  },
+  {
+    "slug": "furadeira-industrial-1-2",
+    "name": "Furadeira industrial mandril 1/2",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "furadeira-mandril-3-8",
+    "name": "Furadeira de mandril 3/8",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "furadeira-industrial-5-8",
+    "name": "Furadeira industrial 5/8",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "furadeira-base-magnetica",
+    "name": "Furadeira base magnética mandril 5/8",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "parafusadeira-220v",
+    "name": "Parafusadeira 220 V",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {
+      "Tensão": "220 V"
+    }
+  },
+  {
+    "slug": "esmerilhadeira-4",
+    "name": "Esmerilhadeira 4 polegadas",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/esmerilhadeiras.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "esmerilhadeira-7",
+    "name": "Esmerilhadeira 7 polegadas",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/esmerilhadeiras.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "lixadeira-7",
+    "name": "Lixadeira 7 polegadas",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "lixadeira-girafa",
+    "name": "Lixadeira girafa",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "lixadeira-orbital",
+    "name": "Lixadeira orbital",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "serra-circular-7",
+    "name": "Serra circular 7 polegadas para madeira",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "serra-circular-9",
+    "name": "Serra circular 9 polegadas para madeira",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "serra-marmore-4",
+    "name": "Serra mármore 4 polegadas",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "policorte-portatil",
+    "name": "Policorte portátil 220 V",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {
+      "Tensão": "220 V"
+    }
+  },
+  {
+    "slug": "politriz-7",
+    "name": "Politriz 7 polegadas",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "solda-inversora-160a",
+    "name": "Máquina de solda inversora 160 A",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/solda.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Corrente": "160 A"
+    }
+  },
+  {
+    "slug": "solda-inversora-200a",
+    "name": "Máquina de solda inversora 200 A",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/solda.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {
+      "Corrente": "200 A"
+    }
+  },
+  {
+    "slug": "compressor-24-libras",
+    "name": "Compressor 24 libras — ar médio",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/compressores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "compressor-140-libras",
+    "name": "Compressor de ar 140 libras",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/compressores.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "rosqueadeira-eletrica",
+    "name": "Rosqueadeira elétrica",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/rosqueadeira.webp",
+      "note": "Imagem de catálogo publicada pela Loca Exata",
+      "contain": true
+    },
+    "specifications": {
+      "Tensão anunciada": "220 V"
+    }
+  },
+  {
+    "slug": "rocadeira",
+    "name": "Roçadeira",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/rocadeira.webp",
+      "note": "Detalhe fotografado na Loca Exata"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "motobomba-centrifuga-gasolina",
+    "name": "Motobomba centrífuga a gasolina",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/motobombas.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "bomba-mangote-2",
+    "name": "Bomba mangote 2 polegadas",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "bomba-mangote-3",
+    "name": "Bomba mangote 3 polegadas",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "bomba-submersa-2",
+    "name": "Bomba submersa 2 polegadas",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "bomba-submersa-3",
+    "name": "Bomba submersa 3 polegadas",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "bomba-submersa-4",
+    "name": "Bomba submersa 4 polegadas",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "motor-acionamento",
+    "name": "Motor de acionamento",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "escada-abrir-3m",
+    "name": "Escada de abrir 3 m",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/escadas.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "escada-fibra-8m",
+    "name": "Escada de fibra 8 m",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/escadas.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "escada-fibra-10m",
+    "name": "Escada de fibra 10 m",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/escadas.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "escada-articulada",
+    "name": "Escada articulada",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/escadas.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "escada-aluminio",
+    "name": "Escada de alumínio",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/products/escadas.webp",
+      "note": "Imagem ilustrativa — modelo sujeito a confirmação",
+      "contain": true
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "escora-metalica-310",
+    "name": "Escora metálica 3,10 m",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/escoras.webp",
+      "note": "Foto da linha de escoras metálicas"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "escora-metalica-450",
+    "name": "Escora metálica 4,5 m",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/escoras.webp",
+      "note": "Foto da linha de escoras metálicas"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "forcado-simples",
+    "name": "Forcado simples",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "forcado-duplo",
+    "name": "Forcado duplo",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "elemento-metalico-1x1",
+    "name": "Elemento metálico 1 × 1 (por peça)",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/andaimes.webp",
+      "note": "Foto da linha de elementos metálicos"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "elemento-metalico-1x15",
+    "name": "Elemento metálico 1 × 1,5 (por peça)",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/andaimes.webp",
+      "note": "Foto da linha de elementos metálicos"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "piso-metalico-1x1",
+    "name": "Piso metálico 1 × 1",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/pisos-metalicos.webp",
+      "note": "Foto da linha de pisos metálicos"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "piso-metalico-1x15",
+    "name": "Piso metálico 1 × 1,5",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/pisos-metalicos.webp",
+      "note": "Foto da linha de pisos metálicos"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "sapato-ajustavel",
+    "name": "Sapato ajustável",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "roda-aco",
+    "name": "Roda de aço",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "diagonal-1x1",
+    "name": "Diagonal 1 × 1",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "diagonal-1x15",
+    "name": "Diagonal 1 × 1,5",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "fermate-90cm",
+    "name": "Fermate 90 cm",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "fermate-125m",
+    "name": "Fermate 1,25 m",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "aspirador-po",
+    "name": "Aspirador de pó",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/aspirador.webp",
+      "note": "Foto da linha de equipamentos da Loca Exata"
+    },
+    "specifications": {}
+  },
+  {
+    "slug": "lavadora-industrial-220v",
+    "name": "Lavadora industrial 220 V",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": {
+      "src": "/images/reais/lavadora-industrial.webp",
+      "note": "Foto da linha de equipamentos da Loca Exata"
+    },
+    "specifications": {
+      "Tensão": "220 V"
+    }
+  },
+  {
+    "slug": "hidrolavadora-gasolina",
+    "name": "Hidrolavadora a gasolina",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "soprador-gasolina",
+    "name": "Soprador a gasolina",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  },
+  {
+    "slug": "talha-manual-2t",
+    "name": "Talha manual 2 t",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {
+      "Capacidade anunciada": "2 t"
+    }
+  },
+  {
+    "slug": "empilhadeira-manual",
+    "name": "Empilhadeira manual",
+    "source": "https://www.instagram.com/loca.exata/",
+    "sourceNote": "Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe.",
+    "photo": null,
+    "specifications": {}
+  }
+]

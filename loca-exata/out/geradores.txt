@@ -1,18 +1,97 @@
 1:"$Sreact.fragment"
-2:I[9416,["619","static/chunks/619-ba102abea3e3d0e4.js","139","static/chunks/139-1970935b2e3049be.js","177","static/chunks/app/layout-bc7de8b02f47f385.js"],"Header"]
-3:I[9766,[],""]
-4:I[8924,[],""]
-5:I[9416,["619","static/chunks/619-ba102abea3e3d0e4.js","139","static/chunks/139-1970935b2e3049be.js","177","static/chunks/app/layout-bc7de8b02f47f385.js"],"Footer"]
-6:I[2664,["619","static/chunks/619-ba102abea3e3d0e4.js","139","static/chunks/139-1970935b2e3049be.js","971","static/chunks/app/geradores/page-9c6c1e33ae6f2a92.js"],"default"]
-7:I[4431,[],"OutletBoundary"]
-9:I[5278,[],"AsyncMetadataOutlet"]
-b:I[4431,[],"ViewportBoundary"]
-d:I[4431,[],"MetadataBoundary"]
-e:"$Sreact.suspense"
-10:I[7150,[],""]
-:HL["/_next/static/css/092037ee07e6d1ea.css","style"]
-0:{"P":null,"b":"mcQmGB4TXhrCuFiO_mk-s","p":"","c":["","geradores"],"i":false,"f":[[["",{"children":["geradores",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/092037ee07e6d1ea.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","children":[["$","head",null,{"children":[["$","script",null,{"id":"google-tag-init","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());"}}],["$","script",null,{"async":true,"src":"https://www.googletagmanager.com/gtm.js?id=GTM-P8R3X2CT"}]]}],["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#conteudo","children":"Pular para o conteúdo"}],["$","$L2",null,{}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L5",null,{}]]}]]}]]}],{"children":["geradores",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","main",null,{"id":"conteudo","children":[["$","section",null,{"className":"page-intro","children":[["$","p",null,{"className":"eyebrow","children":"LOCAÇÃO DE GERADORES"}],["$","h1",null,{"children":["Energia para",["$","br",null,{}],["$","em",null,{"children":"seguir em frente."}]]}],["$","p",null,{"children":"Potências de 3 a 1000 kVA. Escolha a configuração para sua obra, evento ou operação."}]]}],["$","section",null,{"className":"section picker-section","children":["$","$L6",null,{}]}],["$","section",null,{"className":"section help-section","children":[["$","h2",null,{"children":"Não sabe qual escolher?"}],["$","p",null,{"children":"Informe os equipamentos que serão ligados, o local e o período de uso. Nossa equipe orienta a escolha da potência e verifica a tensão adequada."}],["$","a",null,{"className":"button secondary","href":"/contato#orcamento","children":"Receber orientação"}]]}]]}],null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-8:null
-a:{"metadata":[["$","title","0",{"children":"Locação de geradores | Escolha potência e tensão | Loca Exata"}],["$","meta","1",{"name":"description","content":"Locação de máquinas, ferramentas e geradores em Belo Horizonte, com filial em Pará de Minas e atendimento ao Triângulo Mineiro. Consulte equipamentos, escolha potência e tensão e solicite seu orçamento."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]],"error":null,"digest":"$undefined"}
-f:"$a:metadata"
+7:I[7150,[],""]
+:HL["/_next/static/css/9006c35eabe300e7.css","style"]
+2:T97b,window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+window.loadCommercialTags = function(){
+ if(window.commercialTagsLoaded)return;window.commercialTagsLoaded=true;
+ gtag('js', new Date());
+ ['https://www.googletagmanager.com/gtag/js?id=AW-18609808649','https://www.googletagmanager.com/gtm.js?id=GTM-P8R3X2CT'].forEach(function(src){var script=document.createElement('script');script.src=src;script.async=true;document.head.appendChild(script)});
+ dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+};
+try{if(localStorage.getItem('loca-consent')==='accepted'){gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'denied'});window.loadCommercialTags()}}catch(e){}
+
+gtag('config', 'AW-18609808649', {allow_ad_personalization_signals:false});
+
+// Record only deliberate commercial WhatsApp interactions, not page views.
+window.gtag_report_conversion = function(url) {
+  var consent=false;try{consent=localStorage.getItem('loca-consent')==='accepted'}catch(e){}
+  if(!consent){if(url)window.location.href=url;return false;}
+  var finished = false;
+  function finish() {
+    if (finished) return;
+    finished = true;
+    if (url) window.location.href = url;
+  }
+  if (url) window.setTimeout(finish, 900);
+  try {
+    gtag('event', 'conversion', {
+      send_to: 'AW-18609808649/jBQkCKHkkcgdEInK7KlF',
+      event_callback: finish,
+      event_timeout: 800
+    });
+  } catch (error) {
+    finish();
+  }
+  return false;
+};
+document.addEventListener('click', function(event) {
+  if (event.defaultPrevented || event.button !== 0) return;
+  var anchor = event.target instanceof Element ? event.target.closest('a[href]') : null;
+  if (!anchor) return;
+  var destination;
+  try { destination = new URL(anchor.href, window.location.href); } catch (error) { return; }
+  if (destination.protocol !== 'https:' || destination.hostname !== 'wa.me' ||
+      (destination.pathname !== '/5531984966377' && destination.pathname !== '/5531984966377/')) return;
+  if (anchor.target && anchor.target !== '_self' || event.metaKey || event.ctrlKey ||
+      event.shiftKey || event.altKey) {
+    window.gtag_report_conversion();
+    return;
+  }
+  event.preventDefault();
+  window.gtag_report_conversion(anchor.href);
+});0:{"P":null,"b":"IUqUp8cqm8r6ZzCdAmV8N","p":"","c":["","geradores"],"i":false,"f":[[["",{"children":["geradores",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/9006c35eabe300e7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","children":[["$","head",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"@id\":\"https://locaexata.com/#empresa\",\"name\":\"Loca Exata\",\"url\":\"https://locaexata.com\",\"image\":\"https://locaexata.com/images/reais/fachada-placa.webp\",\"description\":\"Locação de geradores, máquinas e equipamentos para construção civil.\",\"telephone\":\"+55 31 3452-5956\",\"email\":\"comercial01.locaexata@gmail.com\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Rua Joaquim Pereira, 550, Santa Branca\",\"addressLocality\":\"Belo Horizonte\",\"addressRegion\":\"MG\",\"postalCode\":\"31565-370\",\"addressCountry\":\"BR\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Belo Horizonte\"},{\"@type\":\"City\",\"name\":\"Pará de Minas\"},{\"@type\":\"Place\",\"name\":\"Triângulo Mineiro\"}]}"}}],["$","script",null,{"id":"google-tag-init","dangerouslySetInnerHTML":{"__html":"$2"}}]]}],"$L3"]}]]}],{"children":["geradores","$L4",{"children":["__PAGE__","$L5",{},null,false]},null,false]},null,false],"$L6",false]],"m":"$undefined","G":["$7",[]],"s":false,"S":true}
+8:I[9416,["619","static/chunks/619-ba102abea3e3d0e4.js","139","static/chunks/139-363d1ffb902ea642.js","177","static/chunks/app/layout-da312614075e6554.js"],"Header"]
+9:I[9766,[],""]
+a:I[8924,[],""]
+b:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","139","static/chunks/139-363d1ffb902ea642.js","971","static/chunks/app/geradores/page-6dda4f44a623b3b3.js"],""]
+c:I[9416,["619","static/chunks/619-ba102abea3e3d0e4.js","139","static/chunks/139-363d1ffb902ea642.js","177","static/chunks/app/layout-da312614075e6554.js"],"Footer"]
+d:I[471,["619","static/chunks/619-ba102abea3e3d0e4.js","139","static/chunks/139-363d1ffb902ea642.js","177","static/chunks/app/layout-da312614075e6554.js"],"default"]
+e:I[2664,["619","static/chunks/619-ba102abea3e3d0e4.js","139","static/chunks/139-363d1ffb902ea642.js","971","static/chunks/app/geradores/page-6dda4f44a623b3b3.js"],"default"]
+25:I[4431,[],"ViewportBoundary"]
+27:I[4431,[],"MetadataBoundary"]
+28:"$Sreact.suspense"
+3:["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#conteudo","children":"Pular para o conteúdo"}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"conteudo","children":["$","section",null,{"className":"page-intro","children":[["$","p",null,{"className":"eyebrow","children":"PÁGINA NÃO ENCONTRADA"}],["$","h1",null,{"children":"Vamos encontrar o equipamento certo."}],["$","p",null,{"children":"Este endereço não está disponível. Consulte nosso catálogo ou fale com a equipe."}],["$","$Lb",null,{"className":"button","href":"/equipamentos","children":"Explorar equipamentos"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Lc",null,{}],["$","$Ld",null,{}]]}]
+4:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+5:["$","$1","c",{"children":[["$","main",null,{"id":"conteudo","children":[["$","section",null,{"className":"page-intro","children":[["$","p",null,{"className":"eyebrow","children":"LOCAÇÃO DE GERADORES"}],["$","h1",null,{"children":"Locação de geradores de energia"}],["$","p",null,{"children":"Potências de 3 a 1000 kVA. Escolha a configuração para sua obra, evento ou operação."}]]}],["$","section",null,{"className":"section picker-section","children":["$","$Le",null,{}]}],["$","section",null,{"className":"section help-section","children":[["$","h2",null,{"children":"Não sabe qual escolher?"}],["$","p",null,{"children":"Informe os equipamentos que serão ligados, o local e o período de uso. Nossa equipe orienta a escolha da potência e verifica a tensão adequada."}],["$","a",null,{"className":"button secondary","href":"/contato#orcamento","children":"Receber orientação"}]]}],["$","section",null,{"className":"section equipment-index","aria-labelledby":"equipment-index-title","children":[["$","h2",null,{"id":"equipment-index-title","children":"Geradores por potência"}],["$","p",null,{"children":"Consulte a ficha de cada equipamento e peça um orçamento de locação."}],["$","ul",null,{"children":[["$","li","gerador-3kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-3kva","children":"Gerador 3 kVA"}]}],["$","li","gerador-8kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-8kva","children":"Gerador 8 kVA"}]}],["$","li","gerador-10kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-10kva","children":"Gerador 10 kVA"}]}],["$","li","gerador-12kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-12kva","children":"Gerador 12 kVA"}]}],["$","li","gerador-15kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-15kva","children":"Gerador 15 kVA"}]}],["$","li","gerador-18kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-18kva","children":"Gerador 18 kVA"}]}],["$","li","gerador-20kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-20kva","children":"Gerador 20 kVA"}]}],["$","li","gerador-25kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-25kva","children":"Gerador 25 kVA"}]}],["$","li","gerador-30kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-30kva","children":"Gerador 30 kVA"}]}],["$","li","gerador-33kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-33kva","children":"Gerador 33 kVA"}]}],["$","li","gerador-40kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-40kva","children":"Gerador 40 kVA"}]}],["$","li","gerador-50kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-50kva","children":"Gerador 50 kVA"}]}],["$","li","gerador-55kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-55kva","children":"Gerador 55 kVA"}]}],["$","li","gerador-60kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-60kva","children":"Gerador 60 kVA"}]}],["$","li","gerador-75kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-75kva","children":"Gerador 75 kVA"}]}],["$","li","gerador-80kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-80kva","children":"Gerador 80 kVA"}]}],["$","li","gerador-100kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-100kva","children":"Gerador 100 kVA"}]}],["$","li","gerador-115kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-115kva","children":"Gerador 115 kVA"}]}],["$","li","gerador-125kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-125kva","children":"Gerador 125 kVA"}]}],["$","li","gerador-150kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-150kva","children":"Gerador 150 kVA"}]}],["$","li","gerador-175kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-175kva","children":"Gerador 175 kVA"}]}],["$","li","gerador-200kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-200kva","children":"Gerador 200 kVA"}]}],["$","li","gerador-225kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-225kva","children":"Gerador 225 kVA"}]}],["$","li","gerador-250kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-250kva","children":"Gerador 250 kVA"}]}],["$","li","gerador-260kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-260kva","children":"Gerador 260 kVA"}]}],["$","li","gerador-300kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-300kva","children":"Gerador 300 kVA"}]}],["$","li","gerador-350kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-350kva","children":"Gerador 350 kVA"}]}],"$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23"]}]]}]]}],null,"$L24"]}]
+6:["$","$1","h",{"children":[null,[["$","$L25",null,{"children":"$L26"}],null],["$","$L27",null,{"children":["$","div",null,{"hidden":true,"children":["$","$28",null,{"fallback":null,"children":"$L29"}]}]}]]}]
+2a:I[4431,[],"OutletBoundary"]
+2c:I[5278,[],"AsyncMetadataOutlet"]
+f:["$","li","gerador-380kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-380kva","children":"Gerador 380 kVA"}]}]
+10:["$","li","gerador-400kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-400kva","children":"Gerador 400 kVA"}]}]
+11:["$","li","gerador-440kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-440kva","children":"Gerador 440 kVA"}]}]
+12:["$","li","gerador-450kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-450kva","children":"Gerador 450 kVA"}]}]
+13:["$","li","gerador-500kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-500kva","children":"Gerador 500 kVA"}]}]
+14:["$","li","gerador-550kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-550kva","children":"Gerador 550 kVA"}]}]
+15:["$","li","gerador-600kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-600kva","children":"Gerador 600 kVA"}]}]
+16:["$","li","gerador-650kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-650kva","children":"Gerador 650 kVA"}]}]
+17:["$","li","gerador-700kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-700kva","children":"Gerador 700 kVA"}]}]
+18:["$","li","gerador-750kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-750kva","children":"Gerador 750 kVA"}]}]
+19:["$","li","gerador-800kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-800kva","children":"Gerador 800 kVA"}]}]
+1a:["$","li","gerador-850kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-850kva","children":"Gerador 850 kVA"}]}]
+1b:["$","li","gerador-900kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-900kva","children":"Gerador 900 kVA"}]}]
+1c:["$","li","gerador-950kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-950kva","children":"Gerador 950 kVA"}]}]
+1d:["$","li","gerador-1000kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-1000kva","children":"Gerador 1000 kVA"}]}]
+1e:["$","li","gerador-3-5kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-3-5kva","children":"Gerador 3,5 kVA"}]}]
+1f:["$","li","gerador-6-5kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-6-5kva","children":"Gerador 6,5 kVA"}]}]
+20:["$","li","gerador-8kva-trifasico",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-8kva-trifasico","children":"Gerador 8 kVA trifásico"}]}]
+21:["$","li","gerador-11kva-trifasico",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-11kva-trifasico","children":"Gerador 11 kVA trifásico"}]}]
+22:["$","li","gerador-12kva-trifasico",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-12kva-trifasico","children":"Gerador 12 kVA trifásico"}]}]
+23:["$","li","gerador-12-5kva",{"children":["$","$Lb",null,{"href":"/equipamentos/gerador-12-5kva","children":"Gerador 12,5 kVA"}]}]
+24:["$","$L2a",null,{"children":["$L2b",["$","$L2c",null,{"promise":"$@2d"}]]}]
+26:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+2b:null
+2e:I[622,[],"IconMark"]
+2d:{"metadata":[["$","title","0",{"children":"Aluguel de Geradores de Energia de 3 a 1000 kVA em BH | Loca Exata"}],["$","meta","1",{"name":"description","content":"Locação de geradores para obras, eventos e indústrias. Consulte as potências disponíveis e solicite um orçamento em Minas Gerais."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"googlebot","content":"index, follow, max-image-preview:large"}],["$","link","4",{"rel":"canonical","href":"https://locaexata.com/geradores"}],["$","meta","5",{"property":"og:title","content":"Aluguel de Geradores de Energia de 3 a 1000 kVA em BH | Loca Exata"}],["$","meta","6",{"property":"og:description","content":"Locação de geradores para obras, eventos e indústrias. Consulte as potências disponíveis e solicite um orçamento em Minas Gerais."}],["$","meta","7",{"property":"og:url","content":"https://locaexata.com/geradores"}],["$","meta","8",{"property":"og:site_name","content":"Loca Exata"}],["$","meta","9",{"property":"og:locale","content":"pt_BR"}],["$","meta","10",{"property":"og:image","content":"https://locaexata.com/images/reais/fachada-placa.webp"}],["$","meta","11",{"property":"og:image:alt","content":"Fachada da Loca Exata"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Aluguel de Geradores de Energia de 3 a 1000 kVA em BH"}],["$","meta","15",{"name":"twitter:description","content":"Locação de geradores para obras, eventos e indústrias. Consulte as potências disponíveis e solicite um orçamento em Minas Gerais."}],["$","meta","16",{"name":"twitter:image","content":"https://locaexata.com/images/reais/fachada-placa.webp"}],["$","link","17",{"rel":"icon","href":"/icon.png?117705aa920cfae2","type":"image/png","sizes":"796x313"}],["$","$L2e","18",{}]],"error":null,"digest":"$undefined"}
+29:"$2d:metadata"

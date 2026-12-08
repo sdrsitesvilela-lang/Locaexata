@@ -1,0 +1,10 @@
+
+> loca-exata@1.0.0 test
+> node scripts/verify-site.cjs
+
+{
+  "routes": 150,
+  "images": 36,
+  "internalLinks": 150,
+  "result": "PASS"
+}

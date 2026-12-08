@@ -1,50 +1,32 @@
 # Loca Exata
 
-Site em Next.js e TypeScript. Identidade preta e laranja, início com fachada ilustrativa, catálogo, página de geradores, apresentação institucional, contato e 59 fichas de equipamentos.
+Next.js 15, React 19 e TypeScript. Site estático com 144 fichas de equipamentos, catálogo pesquisável, seletor de geradores e solicitação pelo WhatsApp. As URLs anteriores são preservadas.
 
-## Executar
+## Desenvolvimento e validação
 
 ```sh
 npm ci
 npm run dev
-```
-
-## Gerar versão estática
-
-```sh
+npm run typecheck
+npm audit
 npm run build
+npm test
 ```
 
-A pasta `out/` contém a versão exportada. Sirva-a com suporte a rotas HTML sem extensão. Não houve publicação no domínio original.
+O build exporta `out/`. A hospedagem deve resolver `/equipamentos/nome` para o HTML correspondente; não substituir páginas inexistentes pela home. `npm test` audita todos os HTML exportados, metadados, imagens, links e quantidade de itens.
 
-## Navegação e orçamento
+`npm run test:browser` exige o export servido em http://localhost:3000 e Chromium em `/usr/bin/chromium`. Valida filtros, busca, orçamento (sem envio), consentimento, conversão, navegação mobile, imagens e acessibilidade. As chamadas externas de rastreamento são interceptadas nesse teste para não gerar conversões reais. O Lighthouse foi executado separadamente; evidências em `research/validation`.
 
-- Catálogo com quatro equipamentos iniciais, expandir/ocultar, categorias e busca.
-- Geradores separados por faixas de potência, seleção de kVA e tensão necessária.
-- Tensões confirmadas para compactos e cabinados vêm das fontes abaixo. Onde não há correspondência publicada por potência, a tensão escolhida é uma solicitação sujeita a confirmação, não garantia de disponibilidade.
-- A troca da potência limpa a tensão escolhida para evitar pedidos com configuração anterior.
-- Orçamento direcionado ao WhatsApp comercial com os dados escolhidos.
-- Visualização aberta apenas pelo botão “Explorar em 360°”, em diálogo acessível. Sem reprodução automática ou links de MP4.
+## Publicação
 
-## Imagens e especificações
+O projeto permanece na branch main do repositório original. A integração Hostinger é administrada externamente. Uma publicação Git não comprova que a implantação foi concluída; conferir o domínio após o deploy.
 
-As sequências são 16 vistas ilustrativas geradas por IA; não são modelos GLB técnicos. O visitante controla a troca de vistas, por arraste, teclado ou botões, e o zoom. A representação da categoria é compartilhada pelas potências de geradores. Mantida uma identificação discreta de imagem ilustrativa. A fachada do início é uma perspectiva ilustrativa baseada na foto original; a foto real permanece na página institucional.
+## Dados e fotografias
 
-As especificações existentes foram preservadas e os dados de tensão complementados conforme as fontes. Dimensões não publicadas não foram inventadas e não ocupam linhas vazias na ficha comercial.
+`app/catalog.json` preserva os 144 itens e respectivas referências. `research/catalog-audit.json` registra cada ficha e sua associação de imagem. Não foram acrescentadas capacidades nem preços. Uma referência genérica ao Instagram não é comprovação individual do modelo; especificações e disponibilidade devem ser confirmadas comercialmente.
 
-Fontes consultadas em 30/11/2026:
-- https://www.locaexata.com.br/geradores
-- https://locaexata.com.br/gerador%2055kva.html
-- https://locaexata.com.br/gerador-10kva.html
-- https://www.locaexata.com.br/
+A pasta `public/images/reais` contém 24 imagens já reduzidas, incluindo imagens de catálogo de furadeira e rosqueadeira. Não foram fornecidos nesta sessão catálogos oficiais integrais, originais do Instagram ou vídeos reais. As imagens de produto preexistentes são identificadas como ilustrativas. Há 44 itens sem imagem associada, explicitamente sinalizados; não se deve considerar o catálogo fotográfico finalizado. Nenhuma fotografia foi reconstruída ou retocada por IA nesta revisão. As imagens institucionais mantêm o ambiente real.
 
-## Verificação
+## Medição e privacidade
 
-```sh
-node scripts/check-redesign.cjs
-npm run build
-```
-
-Testes de componentes em DOM simulado: catálogo 4/17/4, categorias, faixas de potência, opções de tensão, limpeza da seleção, link WhatsApp, abertura/fechamento do visualizador, ausência de rotação automática, avanço manual, zoom e presença de arquivos para 59 produtos. Build e TypeScript aprovados.
-
-A revisão visual final em navegador continua pendente: o preview gerenciado falhou por timeout do relay. Os testes em DOM simulado não validam composição visual, gestos reais no iPhone ou performance de renderização. Nenhuma alegação de 3D fotorrealista em tempo real é feita.
+Preservados AW-18609808649, AW-18609808649/jBQkCKHkkcgdEInK7KlF e GTM-P8R3X2CT. Scripts opcionais carregam somente após consentimento; sem consentimento, orçamento e navegação funcionam normalmente. A conversão mede a intenção de contato, não uma mensagem enviada ou contrato. Revisões futuras do contêiner GTM podem alterar os disparos e exigem nova validação. A política de privacidade descreve o funcionamento implementado e não substitui a revisão dos procedimentos internos da empresa.

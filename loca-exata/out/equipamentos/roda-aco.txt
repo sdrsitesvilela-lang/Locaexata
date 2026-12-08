@@ -1,0 +1,77 @@
+1:"$Sreact.fragment"
+8:I[7150,[],""]
+:HL["/_next/static/css/9006c35eabe300e7.css","style"]
+2:T97b,window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+window.loadCommercialTags = function(){
+ if(window.commercialTagsLoaded)return;window.commercialTagsLoaded=true;
+ gtag('js', new Date());
+ ['https://www.googletagmanager.com/gtag/js?id=AW-18609808649','https://www.googletagmanager.com/gtm.js?id=GTM-P8R3X2CT'].forEach(function(src){var script=document.createElement('script');script.src=src;script.async=true;document.head.appendChild(script)});
+ dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+};
+try{if(localStorage.getItem('loca-consent')==='accepted'){gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'denied'});window.loadCommercialTags()}}catch(e){}
+
+gtag('config', 'AW-18609808649', {allow_ad_personalization_signals:false});
+
+// Record only deliberate commercial WhatsApp interactions, not page views.
+window.gtag_report_conversion = function(url) {
+  var consent=false;try{consent=localStorage.getItem('loca-consent')==='accepted'}catch(e){}
+  if(!consent){if(url)window.location.href=url;return false;}
+  var finished = false;
+  function finish() {
+    if (finished) return;
+    finished = true;
+    if (url) window.location.href = url;
+  }
+  if (url) window.setTimeout(finish, 900);
+  try {
+    gtag('event', 'conversion', {
+      send_to: 'AW-18609808649/jBQkCKHkkcgdEInK7KlF',
+      event_callback: finish,
+      event_timeout: 800
+    });
+  } catch (error) {
+    finish();
+  }
+  return false;
+};
+document.addEventListener('click', function(event) {
+  if (event.defaultPrevented || event.button !== 0) return;
+  var anchor = event.target instanceof Element ? event.target.closest('a[href]') : null;
+  if (!anchor) return;
+  var destination;
+  try { destination = new URL(anchor.href, window.location.href); } catch (error) { return; }
+  if (destination.protocol !== 'https:' || destination.hostname !== 'wa.me' ||
+      (destination.pathname !== '/5531984966377' && destination.pathname !== '/5531984966377/')) return;
+  if (anchor.target && anchor.target !== '_self' || event.metaKey || event.ctrlKey ||
+      event.shiftKey || event.altKey) {
+    window.gtag_report_conversion();
+    return;
+  }
+  event.preventDefault();
+  window.gtag_report_conversion(anchor.href);
+});0:{"P":null,"b":"IUqUp8cqm8r6ZzCdAmV8N","p":"","c":["","equipamentos","roda-aco"],"i":false,"f":[[["",{"children":["equipamentos",{"children":[["slug","roda-aco","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/9006c35eabe300e7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","children":[["$","head",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"@id\":\"https://locaexata.com/#empresa\",\"name\":\"Loca Exata\",\"url\":\"https://locaexata.com\",\"image\":\"https://locaexata.com/images/reais/fachada-placa.webp\",\"description\":\"Locação de geradores, máquinas e equipamentos para construção civil.\",\"telephone\":\"+55 31 3452-5956\",\"email\":\"comercial01.locaexata@gmail.com\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Rua Joaquim Pereira, 550, Santa Branca\",\"addressLocality\":\"Belo Horizonte\",\"addressRegion\":\"MG\",\"postalCode\":\"31565-370\",\"addressCountry\":\"BR\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Belo Horizonte\"},{\"@type\":\"City\",\"name\":\"Pará de Minas\"},{\"@type\":\"Place\",\"name\":\"Triângulo Mineiro\"}]}"}}],["$","script",null,{"id":"google-tag-init","dangerouslySetInnerHTML":{"__html":"$2"}}]]}],"$L3"]}]]}],{"children":["equipamentos","$L4",{"children":[["slug","roda-aco","d"],"$L5",{"children":["__PAGE__","$L6",{},null,false]},null,false]},null,false]},null,false],"$L7",false]],"m":"$undefined","G":["$8",[]],"s":false,"S":true}
+9:I[9416,["619","static/chunks/619-ba102abea3e3d0e4.js","139","static/chunks/139-363d1ffb902ea642.js","177","static/chunks/app/layout-da312614075e6554.js"],"Header"]
+a:I[9766,[],""]
+b:I[8924,[],""]
+c:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","518","static/chunks/app/equipamentos/%5Bslug%5D/page-134e51cc780b933f.js"],""]
+d:I[9416,["619","static/chunks/619-ba102abea3e3d0e4.js","139","static/chunks/139-363d1ffb902ea642.js","177","static/chunks/app/layout-da312614075e6554.js"],"Footer"]
+e:I[471,["619","static/chunks/619-ba102abea3e3d0e4.js","139","static/chunks/139-363d1ffb902ea642.js","177","static/chunks/app/layout-da312614075e6554.js"],"default"]
+10:I[4431,[],"OutletBoundary"]
+12:I[5278,[],"AsyncMetadataOutlet"]
+14:I[4431,[],"ViewportBoundary"]
+16:I[4431,[],"MetadataBoundary"]
+17:"$Sreact.suspense"
+3:["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#conteudo","children":"Pular para o conteúdo"}],["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"conteudo","children":["$","section",null,{"className":"page-intro","children":[["$","p",null,{"className":"eyebrow","children":"PÁGINA NÃO ENCONTRADA"}],["$","h1",null,{"children":"Vamos encontrar o equipamento certo."}],["$","p",null,{"children":"Este endereço não está disponível. Consulte nosso catálogo ou fale com a equipe."}],["$","$Lc",null,{"className":"button","href":"/equipamentos","children":"Explorar equipamentos"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Ld",null,{}],["$","$Le",null,{}]]}]
+4:["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+5:["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+6:["$","$1","c",{"children":["$Lf",null,["$","$L10",null,{"children":["$L11",["$","$L12",null,{"promise":"$@13"}]]}]]}]
+7:["$","$1","h",{"children":[null,[["$","$L14",null,{"children":"$L15"}],null],["$","$L16",null,{"children":["$","div",null,{"hidden":true,"children":["$","$17",null,{"fallback":null,"children":"$L18"}]}]}]]}]
+19:I[5736,["619","static/chunks/619-ba102abea3e3d0e4.js","518","static/chunks/app/equipamentos/%5Bslug%5D/page-134e51cc780b933f.js"],"default"]
+f:["$","main",null,{"id":"conteudo","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Início\",\"item\":\"https://locaexata.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Equipamentos\",\"item\":\"https://locaexata.com/equipamentos\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Roda de aço\",\"item\":\"https://locaexata.com/equipamentos/roda-aco\"}]}"}}],["$","div",null,{"className":"breadcrumbs","children":[["$","$Lc",null,{"href":"/","children":"Início"}],["$","span",null,{"children":"/"}],["$","$Lc",null,{"href":"/equipamentos","children":"Equipamentos"}],["$","span",null,{"children":"/"}],["$","span",null,{"children":"Roda de aço"}]]}],["$","section",null,{"className":"section detail-grid","children":[["$","$L19",null,{"slug":"roda-aco","name":"Roda de aço"}],["$","div",null,{"className":"detail-copy","children":[["$","p",null,{"className":"eyebrow","children":["ACESSO"," · LOCAÇÃO"]}],["$","h1",null,{"children":"Roda de aço"}],["$","p",null,{"className":"detail-description","children":"Componente para acesso, escoramento ou estrutura de obra."}],false,["$","details",null,{"className":"source-note","children":[["$","summary",null,{"children":"Sobre as informações técnicas"}],["$","p",null,{"children":"Item anunciado no catálogo ou publicação da Loca Exata. Consulte o modelo e a disponibilidade atual com a equipe."}],["$","a",null,{"className":"text-link","href":"https://www.instagram.com/loca.exata/","target":"_blank","rel":"noreferrer","children":"Consultar referência da empresa"}]]}],["$","p",null,{"className":"availability-note","children":"Consulte a disponibilidade e as condições de locação. A equipe confirma o modelo e as características para sua aplicação."}],["$","a",null,{"className":"button","href":"https://wa.me/5531984966377?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20Roda%20de%20a%C3%A7o.","target":"_blank","rel":"noreferrer","children":"Solicitar orçamento"}],false]}]]}],["$","section",null,{"className":"section","children":[["$","div",null,{"className":"section-heading","children":["$","h2",null,{"children":"Equipamentos relacionados"}]}],["$","div",null,{"className":"related-grid","children":[["$","$Lc","andaimes",{"href":"/equipamentos/andaimes","children":["Andaimes metálicos"," ↗"]}],["$","$Lc","escadas",{"href":"/equipamentos/escadas","children":["Escada de fibra"," ↗"]}],["$","$Lc","escada-abrir-3m",{"href":"/equipamentos/escada-abrir-3m","children":["Escada de abrir 3 m"," ↗"]}]]}]]}],["$","section",null,{"className":"detail-help","children":[["$","h2",null,{"children":"Precisa de ajuda para escolher?"}],["$","p",null,{"children":"Fale com a equipe e encontre o equipamento adequado para o seu projeto."}],["$","$Lc",null,{"href":"/contato","className":"button secondary","children":"Falar com a Loca Exata"}]]}]]}]
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+11:null
+1a:I[622,[],"IconMark"]
+13:{"metadata":[["$","title","0",{"children":"Locação de Roda de aço em BH | Loca Exata"}],["$","meta","1",{"name":"description","content":"Componente para acesso, escoramento ou estrutura de obra. Consulte disponibilidade e orçamento de locação com a Loca Exata."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"googlebot","content":"index, follow, max-image-preview:large"}],["$","link","4",{"rel":"canonical","href":"https://locaexata.com/equipamentos/roda-aco"}],["$","meta","5",{"property":"og:title","content":"Locação de Roda de aço em BH | Loca Exata"}],["$","meta","6",{"property":"og:description","content":"Componente para acesso, escoramento ou estrutura de obra. Consulte disponibilidade e orçamento de locação com a Loca Exata."}],["$","meta","7",{"property":"og:url","content":"https://locaexata.com/equipamentos/roda-aco"}],["$","meta","8",{"property":"og:site_name","content":"Loca Exata"}],["$","meta","9",{"property":"og:locale","content":"pt_BR"}],["$","meta","10",{"property":"og:image","content":"https://locaexata.com/images/reais/fachada-placa.webp"}],["$","meta","11",{"property":"og:image:alt","content":"Fachada da Loca Exata"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Locação de Roda de aço em BH"}],["$","meta","15",{"name":"twitter:description","content":"Componente para acesso, escoramento ou estrutura de obra. Consulte disponibilidade e orçamento de locação com a Loca Exata."}],["$","meta","16",{"name":"twitter:image","content":"https://locaexata.com/images/reais/fachada-placa.webp"}],["$","link","17",{"rel":"icon","href":"/icon.png?117705aa920cfae2","type":"image/png","sizes":"796x313"}],["$","$L1a","18",{}]],"error":null,"digest":"$undefined"}
+18:"$13:metadata"

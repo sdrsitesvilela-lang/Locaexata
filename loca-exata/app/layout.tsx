@@ -1,6 +1,7 @@
 import type {Metadata} from 'next';
 import {Header,Footer} from './SiteChrome';
 import './style.css';
+import Consent from './Consent';
 import {siteUrl} from './seo';
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -31,12 +32,21 @@ const business = {
 };
 export default function Layout({children}:{children:React.ReactNode}){return <html lang="pt-BR"><head><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(business).replace(/</g, "\\u003c")}}/><script id="google-tag-init" dangerouslySetInnerHTML={{__html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
-gtag('js', new Date());
+gtag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+window.loadCommercialTags = function(){
+ if(window.commercialTagsLoaded)return;window.commercialTagsLoaded=true;
+ gtag('js', new Date());
+ ['https://www.googletagmanager.com/gtag/js?id=AW-18609808649','https://www.googletagmanager.com/gtm.js?id=GTM-P8R3X2CT'].forEach(function(src){var script=document.createElement('script');script.src=src;script.async=true;document.head.appendChild(script)});
+ dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+};
+try{if(localStorage.getItem('loca-consent')==='accepted'){gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'denied'});window.loadCommercialTags()}}catch(e){}
+
 gtag('config', 'AW-18609808649', {allow_ad_personalization_signals:false});
 
 // Record only deliberate commercial WhatsApp interactions, not page views.
 window.gtag_report_conversion = function(url) {
+  var consent=false;try{consent=localStorage.getItem('loca-consent')==='accepted'}catch(e){}
+  if(!consent){if(url)window.location.href=url;return false;}
   var finished = false;
   function finish() {
     if (finished) return;
@@ -70,4 +80,4 @@ document.addEventListener('click', function(event) {
   }
   event.preventDefault();
   window.gtag_report_conversion(anchor.href);
-});`}}/><script async src="https://www.googletagmanager.com/gtag/js?id=AW-18609808649"/><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P8R3X2CT"/></head><body><a className="skip" href="#conteudo">Pular para o conteúdo</a><Header/>{children}<Footer/></body></html>}
+});`}}/></head><body><a className="skip" href="#conteudo">Pular para o conteúdo</a><Header/>{children}<Footer/><Consent/></body></html>}
