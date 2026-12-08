@@ -15,7 +15,7 @@ const business = {
   '@id': siteUrl + '/#empresa',
   name: 'Loca Exata',
   url: siteUrl,
-  image: siteUrl + '/images/fachada.jpg',
+  image: siteUrl + '/images/reais/fachada-placa.webp',
   description: 'Locação de geradores, máquinas e equipamentos para construção civil.',
   telephone: '+55 31 3452-5956',
   email: 'comercial01.locaexata@gmail.com',

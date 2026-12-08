@@ -14,8 +14,8 @@ export function pageMetadata(title: string, description: string, path: string): 
       siteName: 'Loca Exata',
       locale: 'pt_BR',
       type: 'website',
-      images: [{ url: '/images/fachada.jpg', alt: 'Fachada da Loca Exata' }],
+      images: [{ url: '/images/reais/fachada-placa.webp', alt: 'Fachada da Loca Exata' }],
     },
-    twitter: { card: 'summary_large_image', title, description, images: ['/images/fachada.jpg'] },
+    twitter: { card: 'summary_large_image', title, description, images: ['/images/reais/fachada-placa.webp'] },
   };
 }
