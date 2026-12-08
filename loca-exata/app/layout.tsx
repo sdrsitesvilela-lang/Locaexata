@@ -1,8 +1,35 @@
 import type {Metadata} from 'next';
 import {Header,Footer} from './SiteChrome';
 import './style.css';
-export const metadata:Metadata={title:{default:'Loca Exata | Locação de equipamentos e geradores',template:'%s | Loca Exata'},description:'Locação de máquinas, ferramentas e geradores em Belo Horizonte, com filial em Pará de Minas e atendimento ao Triângulo Mineiro. Consulte equipamentos, escolha potência e tensão e solicite seu orçamento.',robots:{index:false,follow:false}};
-export default function Layout({children}:{children:React.ReactNode}){return <html lang="pt-BR"><head><script id="google-tag-init" dangerouslySetInnerHTML={{__html: `window.dataLayer = window.dataLayer || [];
+import {siteUrl} from './seo';
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  title: { default: 'Aluguel de Geradores e Equipamentos em BH | Loca Exata', template: '%s | Loca Exata' },
+  description: 'Aluguel de geradores de 3 a 1000 kVA, máquinas e equipamentos para construção em Belo Horizonte, Pará de Minas e Triângulo Mineiro. Solicite um orçamento.',
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large' } },
+  openGraph: { siteName: 'Loca Exata', locale: 'pt_BR', type: 'website' },
+};
+const business = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  '@id': siteUrl + '/#empresa',
+  name: 'Loca Exata',
+  url: siteUrl,
+  image: siteUrl + '/images/fachada.jpg',
+  description: 'Locação de geradores, máquinas e equipamentos para construção civil.',
+  telephone: '+55 31 3452-5956',
+  email: 'comercial01.locaexata@gmail.com',
+  address: {
+    '@type': 'PostalAddress', streetAddress: 'Rua Joaquim Pereira, 550, Santa Branca',
+    addressLocality: 'Belo Horizonte', addressRegion: 'MG', postalCode: '31565-370', addressCountry: 'BR'
+  },
+  areaServed: [
+    {'@type': 'City', name: 'Belo Horizonte'},
+    {'@type': 'City', name: 'Pará de Minas'},
+    {'@type': 'Place', name: 'Triângulo Mineiro'}
+  ]
+};
+export default function Layout({children}:{children:React.ReactNode}){return <html lang="pt-BR"><head><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(business).replace(/</g, "\\u003c")}}/><script id="google-tag-init" dangerouslySetInnerHTML={{__html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 gtag('js', new Date());
