@@ -1,5 +1,0 @@
-User-Agent: *
-Allow: /
-
-Host: https://locaexata.com
-Sitemap: https://locaexata.com/sitemap.xml

@@ -1,0 +1,25 @@
+import {createClient} from 'npm:@supabase/supabase-js@2.120.0';
+const db=createClient(Deno.env.get('SUPABASE_URL')!,Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!,{auth:{persistSession:false,autoRefreshToken:false}});
+const sha=async(v:string)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)))).map(x=>x.toString(16).padStart(2,'0')).join('');
+Deno.serve(async(req)=>{
+ const origin=req.headers.get('origin')||'';
+ const allowed=['https://locaexata.com','https://www.locaexata.com','http://localhost:3000'];
+ const headers={'Content-Type':'application/json','Cache-Control':'no-store','Access-Control-Allow-Origin':allowed.includes(origin)?origin:'https://locaexata.com','Vary':'Origin','Access-Control-Allow-Headers':'content-type,apikey,authorization','Access-Control-Allow-Methods':'POST,OPTIONS'};
+ const reply=(body:unknown,status=200)=>new Response(JSON.stringify(body),{status,headers});
+ if(req.method==='OPTIONS')return new Response(null,{status:204,headers});
+ if(req.method!=='POST')return reply({error:'Método não permitido.'},405);
+ if(origin&&!allowed.includes(origin))return reply({error:'Origem inválida.'},403);
+ if(Number(req.headers.get('content-length')||0)>2048)return reply({error:'Requisição inválida.'},400);
+ try{
+ const {token,password}=await req.json();
+ if(typeof token!=='string'||token.length!==64||typeof password!=='string'||password.length<12||password.length>128)return reply({error:'Use o link de ativação e uma senha de 12 a 128 caracteres.'},400);
+ const digest=await sha(token);
+ const {data:claim,error:claimError}=await db.from('admin_bootstrap').update({claimed_at:new Date().toISOString()}).eq('id',1).eq('token_hash',digest).is('claimed_at',null).gt('expires_at',new Date().toISOString()).select('id').maybeSingle();
+ if(claimError||!claim)return reply({error:'Link inválido, expirado ou já utilizado.'},403);
+ const {data,error}=await db.auth.admin.createUser({email:'loca.2027@admin.locaexata.invalid',password,email_confirm:true,app_metadata:{username:'Loca.2027'}});
+ if(error||!data.user){await db.from('admin_bootstrap').update({claimed_at:null}).eq('id',1).eq('token_hash',digest);return reply({error:'Não foi possível ativar. Contate o responsável pelo site.'},500)}
+ const {error:roleError}=await db.from('catalog_admins').insert({user_id:data.user.id});
+ if(roleError){await db.auth.admin.deleteUser(data.user.id);await db.from('admin_bootstrap').update({claimed_at:null}).eq('id',1).eq('token_hash',digest);return reply({error:'Não foi possível ativar o administrador.'},500)}
+ return reply({ok:true});
+ }catch{return reply({error:'Requisição inválida.'},400)}
+});

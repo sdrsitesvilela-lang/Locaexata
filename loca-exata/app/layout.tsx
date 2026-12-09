@@ -34,12 +34,13 @@ export default function Layout({children}:{children:React.ReactNode}){return <ht
 function gtag(){dataLayer.push(arguments);}
 gtag('consent', 'default', {ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
 window.loadCommercialTags = function(){
+ if(location.pathname.startsWith('/admin'))return;
  if(window.commercialTagsLoaded)return;window.commercialTagsLoaded=true;
  gtag('js', new Date());
  ['https://www.googletagmanager.com/gtag/js?id=AW-18609808649','https://www.googletagmanager.com/gtm.js?id=GTM-P8R3X2CT'].forEach(function(src){var script=document.createElement('script');script.src=src;script.async=true;document.head.appendChild(script)});
  dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
 };
-try{if(localStorage.getItem('loca-consent')==='accepted'){gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'denied'});window.loadCommercialTags()}}catch(e){}
+try{if(!location.pathname.startsWith('/admin')&&localStorage.getItem('loca-consent')==='accepted'){gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'denied'});window.loadCommercialTags()}}catch(e){}
 
 gtag('config', 'AW-18609808649', {allow_ad_personalization_signals:false});
 

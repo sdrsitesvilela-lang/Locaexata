@@ -1,0 +1,38 @@
+> loca-exata@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.29
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 1612ms
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/8) ...
+   Generating static pages (2/8)
+   Generating static pages (4/8)
+   Generating static pages (6/8)
+ ✓ Generating static pages (8/8)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ƒ /                                    1.35 kB         107 kB
+├ ○ /_not-found                            133 B         103 kB
+├ ○ /admin                               70.7 kB         173 kB
+├ ƒ /contato                               907 B         104 kB
+├ ƒ /equipamentos                        3.79 kB         110 kB
+├ ƒ /equipamentos/[slug]                 2.24 kB         108 kB
+├ ƒ /geradores                           4.52 kB         111 kB
+├ ○ /icon.png                                0 B            0 B
+├ ○ /privacidade                           133 B         103 kB
+├ ○ /robots.txt                            133 B         103 kB
+├ ƒ /sitemap.xml                           133 B         103 kB
+└ ○ /sobre                                 164 B         106 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/255-73938ce8a8eac1ad.js       46.6 kB
+  ├ chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB
+  └ other shared chunks (total)          1.93 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
